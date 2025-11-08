@@ -1,0 +1,93 @@
+.discriptionbox {
+  margin: 60px auto;
+  padding: 40px 60px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+  font-family: "Poppins", sans-serif;
+  max-width: 1000px;
+  transition: all 0.3s ease;
+}
+
+.discriptionbox:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* ---------- HEADER (NAVIGATION BAR) ---------- */
+.discriptionbox-navi {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #222;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 12px;
+  margin-bottom: 20px;
+}
+
+.discriptionbox-navi-box {
+  background: #040404;
+  color: #fff;
+  padding: 6px 16px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.discriptionbox-navi-box:hover {
+  background: #ff1f73;
+  transform: scale(1.05);
+}
+
+.discriptionbox-navi-box-fade {
+  color: #999;
+  font-size: 16px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.discriptionbox-navi-box-fade:hover {
+  color: #555;
+}
+
+/* ---------- DESCRIPTION TEXT ---------- */
+.discriptionbox-text {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #444;
+  text-align: justify;
+  letter-spacing: 0.2px;
+}
+
+.discriptionbox-text p {
+  margin-bottom: 20px;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 768px) {
+  .discriptionbox {
+    padding: 25px;
+    margin: 30px 15px;
+  }
+
+  .discriptionbox-navi {
+    flex-wrap: wrap;
+    font-size: 16px;
+    gap: 10px;
+  }
+
+  .discriptionbox-navi-box,
+  .discriptionbox-navi-box-fade {
+    font-size: 14px;
+    padding: 5px 12px;
+  }
+
+  .discriptionbox-text {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+}

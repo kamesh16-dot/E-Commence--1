@@ -1,0 +1,97 @@
+.new-collection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  min-height: 90vh;
+  width: 100%;
+  padding: 60px 0;
+  background: linear-gradient(180deg, #ffffff, #f8f8f8);
+}
+
+.new-collection h1 {
+  color: #171717;
+  font-size: 48px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-top: 20px;
+  transition: color 0.3s ease;
+}
+
+.new-collection h1:hover {
+  color: #ff4d8b;
+}
+
+.new-collection hr {
+  width: 220px;
+  height: 5px;
+  border-radius: 10px;
+  background-color: #252525;
+  margin-top: 10px;
+  border: none;
+}
+
+.collection {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 30px;
+  margin-top: 50px;
+  width: 90%;
+  transition: all 0.3s ease;
+}
+
+/* Each item card inside collection (if exists) */
+.collection .item {
+  flex: 1 1 calc(25% - 30px);
+  min-width: 250px;
+  max-width: 300px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.collection .item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .collection .item {
+    flex: 1 1 calc(33.33% - 20px);
+  }
+}
+
+@media (max-width: 768px) {
+  .new-collection h1 {
+    font-size: 36px;
+  }
+
+  .collection {
+    gap: 20px;
+  }
+
+  .collection .item {
+    flex: 1 1 calc(50% - 20px);
+  }
+}
+
+@media (max-width: 480px) {
+  .new-collection h1 {
+    font-size: 28px;
+  }
+
+  .collection .item {
+    flex: 1 1 100%;
+  }
+
+  .new-collection hr {
+    width: 150px;
+    height: 4px;
+  }
+}

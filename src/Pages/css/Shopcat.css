@@ -1,0 +1,137 @@
+.shopcat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  width: 100%;
+  padding: 20px;
+}
+
+.shop-cat-banner {
+  width: 100%;
+  max-height: 350px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+.shop-cat-shot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  max-width: 1200px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+  gap: 15px; /* adds spacing between items when wrapped */
+}
+
+.shop-cat-shot p {
+  font-size: 16px;
+  font-weight: 500;
+  color: #555;
+  margin: 0;
+}
+
+.shop-cat-shot p span {
+  font-weight: 600;
+  color: #222;
+}
+
+
+.shop-cat-shot-2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  color: #333;
+
+  padding: 8px 18px;         
+  background-color: #f5f5f5;  
+  border: 2px solid #ccc;     
+  border-radius: 8px;
+  transition: all 0.3s ease;   
+          
+}
+
+.shop-cat-shot-2 img {
+  width: 16px;
+  height: 16px;
+  transition: transform 0.3s ease;
+}
+
+.shop-cat-shot-2:hover {
+  background-color: #ff4d8b;
+  border-color: #ff4d8b;
+  color: #fff;
+}
+
+.shop-cat-shot-2:hover img {
+  transform: rotate(20deg);   /* Slight icon animation on hover */
+}
+
+.shop-cat-shot-2:active {
+  transform: scale(0.97);     /* Press effect */
+}
+
+.shop-cat-shot-3 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+  width: 90%;
+  max-width: 1200px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .shop-cat-shot {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .shop-cat-shot-3 {
+    gap: 15px;
+  }
+
+  .shop-cat-shot p,
+  .shop-cat-shot-2 {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .shop-cat-shot-3 {
+    gap: 10px;
+  }
+
+  .shop-cat-banner {
+    max-height: 250px;
+  }
+}
+.shop-cat-shot-btn {
+  margin: 20px 0;
+  padding: 10px 25px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #222;
+  cursor: pointer;
+  border: 2px solid #222;
+  border-radius: 8px;
+  background-color: transparent;
+  transition: all 0.3s ease;
+  display: inline-block;
+  text-align: center;
+}
+
+.shop-cat-shot-btn:hover {
+  color: #fff;
+  background-color: #ff4d8b;
+  border-color: #ff4d8b;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(255, 77, 139, 0.3);
+}
